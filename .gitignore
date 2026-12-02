@@ -1,0 +1,10 @@
+.env
+*.env
+node_modules/
+frontend/node_modules/
+frontend/dist/
+contracts/out/
+contracts/cache/
+__pycache__/
+agent/.venv/
+*.tsbuildinfo

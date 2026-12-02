@@ -1,0 +1,28 @@
+Compiling 1 files with Solc 0.8.24
+Solc 0.8.24 finished in 2.01s
+Compiler run successful!
+
+Ran 20 tests for test/BaseGuard.t.sol:BaseGuardTest
+[PASS] testAdminOwnerOnly() (gas: 57684)
+[PASS] testAgentRebalanceHappyPath() (gas: 797452)
+[PASS] testCircuitBreakerBlocksIncreaseAllowsDerisk() (gas: 1216666)
+[PASS] testCooldownReverts() (gas: 683786)
+[PASS] testDepositAndWithdraw() (gas: 346709)
+[PASS] testDepositZeroReverts() (gas: 29671)
+[PASS] testExchangeBuySellRoundtrip() (gas: 247080)
+[PASS] testFaucetFor() (gas: 82974)
+[PASS] testFaucetRateLimit() (gas: 84558)
+[PASS] testGetPriceAgo() (gas: 118034)
+[PASS] testOracleScenarioMoves() (gas: 278772)
+[PASS] testReasoningEventEmitted() (gas: 515437)
+[PASS] testRebalanceCapExceededReverts() (gas: 282780)
+[PASS] testRebalanceEmptyVaultReverts() (gas: 88626)
+[PASS] testRebalanceNonAgentReverts() (gas: 234770)
+[PASS] testRebalanceSumOver100Reverts() (gas: 290041)
+[PASS] testRebalanceUnsupportedTokenReverts() (gas: 268775)
+[PASS] testSmallDipDoesNotTripBreaker() (gas: 611157)
+[PASS] testTokenTransferApproveTransferFrom() (gas: 152566)
+[PASS] testWithdrawAfterRebalanceLiquidates() (gas: 722498)
+Suite result: ok. 20 passed; 0 failed; 0 skipped; finished in 60.95ms (60.97ms CPU time)
+
+Ran 1 test suite in 65.93ms (60.95ms CPU time): 20 tests passed, 0 failed, 0 skipped (20 total tests)
