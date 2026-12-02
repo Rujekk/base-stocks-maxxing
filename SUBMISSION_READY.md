@@ -1,7 +1,7 @@
 # SUBMISSION_READY — BaseGuard Equity Agent
 ### Base Builder Quest "Stocks Maxxing Season" — submission closes **Dec 12, 2026, 11:59 PM UTC**
 
-> **STATUS (2026-12-02):** Build complete (contracts, 20/20 tests, agent, frontend build). **Live deployment is BLOCKED on free-faucet funding** — every programmatic faucet route is captcha/login/mainnet-balance gated (see "Faucet blocker" below). One manual faucet claim in a browser unblocks the rest; all remaining steps are scripted and run unattended. **The X post below is a DRAFT — not posted. The official form is NOT submitted.**
+> **STATUS (2026-12-02):** Build complete (contracts, 20/20 tests, agent, frontend). **Repo public + frontend LIVE on GitHub Pages in placeholder mode** (zero addresses; clearly bannered in-app). **On-chain deployment is BLOCKED on free-faucet funding** — every programmatic faucet route is captcha/login/mainnet-balance gated (see "Faucet blocker" below). One manual faucet claim in a browser unblocks the rest; all remaining steps are scripted and run unattended. **The X post below is a DRAFT — not posted. The official form is NOT submitted.**
 
 ---
 
