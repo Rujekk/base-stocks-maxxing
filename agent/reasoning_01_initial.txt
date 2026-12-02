@@ -1,0 +1,9 @@
+BaseGuard Agent decision — REBALANCE #1 — initial momentum/risk-parity allocation
+Time (unix): 1796218228
+tNVDA: price $187.42 (1h ago $187.42), momentum +0.00%, vol proxy 2.00%, score 15.000
+tAAPL: price $232.15 (1h ago $232.15), momentum +0.00%, vol proxy 2.00%, score 15.000
+tTSLA: price $342.74 (1h ago $342.74), momentum +0.00%, vol proxy 2.00%, score 15.000
+tSPY: price $598.31 (1h ago $598.31), momentum +0.00%, vol proxy 2.00%, score 15.000
+Targets (bps): {'tNVDA': 2250, 'tAAPL': 2250, 'tTSLA': 2250, 'tSPY': 2250}
+Policy respected: each target <= 3800 bps (cap 4000), sum 9000 <= 10000.
+Strategy: momentum + volatility-adjusted risk parity.

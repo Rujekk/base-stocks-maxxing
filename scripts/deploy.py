@@ -66,7 +66,7 @@ def deploy(artifact, *ctor_args):
         sig = ctor_args[0]
         enc = run([CAST, "abi-encode", sig, *ctor_args[1:]]).stdout.strip()
         bytecode = bytecode + enc[2:]
-    r = run([CAST, "send", "--create", bytecode, "--rpc-url", RPC, "--private-key", PK, "--json"])
+    r = run([CAST, "send", "--rpc-url", RPC, "--private-key", PK, "--json", "--create", bytecode])
     data = json.loads(r.stdout)
     return data["contractAddress"], data["transactionHash"], int(data["status"], 16)
 

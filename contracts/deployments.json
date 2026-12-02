@@ -1,0 +1,32 @@
+{
+  "project": "BaseGuard Equity Agent",
+  "network": "Base Sepolia",
+  "chainId": 84532,
+  "rpc": "https://sepolia.base.org",
+  "explorer": "https://sepolia.basescan.org",
+  "deployer": "0x6Ae734e0E367994b5f1c2418046867DB29d93759",
+  "agent": "0x6Ae734e0E367994b5f1c2418046867DB29d93759",
+  "deployedAt": 1796217841,
+  "contracts": {
+    "tUSDC": "0x908fc8e33009fe1f8577373e5a90d0535cfb2d8f",
+    "tNVDA": "0xd16cf40ac674862aaea9c80c6a41a2fa861339b2",
+    "tAAPL": "0xea9b441b25ce84423b43f8b642c52491480ba270",
+    "tTSLA": "0x7608f6d0a348a97d0802b610bd9663a868f14f57",
+    "tSPY": "0xf3669abc8f8d9942643b1f37203d3c8e0957fb7c",
+    "ProgrammableStockOracle": "0xd5f6a3c188f357e02a2c684a242a602e2caa5996",
+    "MockExchange": "0xdbb9156388c6d62036fcc589d2522c067a41249b",
+    "AgenticStockVault": "0x58c106b371566e75544f97f4ae812e19591db7ef"
+  },
+  "initialPricesUSD": {
+    "tNVDA": 187.42,
+    "tAAPL": 232.15,
+    "tTSLA": 342.74,
+    "tSPY": 598.31
+  },
+  "policy": {
+    "maxAllocBps": 4000,
+    "stopLossBps": 800,
+    "breakerWindowSeconds": 3600,
+    "cooldownSeconds": 30
+  }
+}

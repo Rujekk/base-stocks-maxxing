@@ -77,7 +77,7 @@ class Chain:
         self.acct = self.w3.eth.account.from_key(self.pk)
         self.addr = self.acct.address
         dep = json.load(open(os.path.join(ROOT, "contracts/deployments.json")))
-        self.c = dep["contracts"]
+        self.c = {k: Web3.to_checksum_address(v) for k, v in dep["contracts"].items()}
         self.usdc = self._contract(self.c["tUSDC"], MIN_ABI["MockToken"])
         self.oracle = self._contract(self.c["ProgrammableStockOracle"], MIN_ABI["Oracle"])
         self.vault = self._contract(self.c["AgenticStockVault"], MIN_ABI["Vault"])

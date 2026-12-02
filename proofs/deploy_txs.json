@@ -1,0 +1,77 @@
+[
+  {
+    "label": "deploy tUSDC",
+    "txHash": "0x83f87848e66bd6904858769cb9320bbc909dc59eb462d828bdae9ffd316d82f9",
+    "status": "success"
+  },
+  {
+    "label": "deploy tNVDA",
+    "txHash": "0x48984452e70143ec278c7a37c0de7e837c465e778ae0316197c64bfe4b8dff5c",
+    "status": "success"
+  },
+  {
+    "label": "deploy tAAPL",
+    "txHash": "0x4fac1bcc948dcfea60087ff597384986f61425771e5a67c3b2337ef0efabbacb",
+    "status": "success"
+  },
+  {
+    "label": "deploy tTSLA",
+    "txHash": "0x992c34b3fa23fdb7fe64453e2a2049d2b0fdfb197f2d917433916fc7004a16a0",
+    "status": "success"
+  },
+  {
+    "label": "deploy tSPY",
+    "txHash": "0x73212dbe6c28d3e55af038ea5c1fbbfd0653ca8348ac60b8e744cc0246719a62",
+    "status": "success"
+  },
+  {
+    "label": "deploy ProgrammableStockOracle",
+    "txHash": "0x2c396b24ad22ab0bfa95ff1f349abc9646a5d15908bdd23d358ee7d972107038",
+    "status": "success"
+  },
+  {
+    "label": "deploy MockExchange",
+    "txHash": "0x86d04e7188e6b4170b5409042ebe47db38e045d231cc451abb9ad1a14f1788f2",
+    "status": "success"
+  },
+  {
+    "label": "deploy AgenticStockVault",
+    "txHash": "0x8a83a8014d0b2372447b056787eecc86b6d9fac4af9144231cfef1dc7a365c84",
+    "status": "success"
+  },
+  {
+    "label": "oracle.setPrices (INIT)",
+    "txHash": "0xb37bcd1155eb12185db11c67a4899ffce97846c5c36ac4729597726deb9bbc27",
+    "status": "success"
+  },
+  {
+    "label": "tUSDC.faucetFor(exchange)",
+    "txHash": "0x9e091037d4e4ba72fcbce0fa18367a6f1b9d2d53e965a4492a5fec630d9574f4",
+    "status": "success"
+  },
+  {
+    "label": "tNVDA.faucetFor(exchange)",
+    "txHash": "0x89c42963f6c4e8bc1bfbae6ae5f8265168db1e70d72c69310de695b3d589117c",
+    "status": "success"
+  },
+  {
+    "label": "tAAPL.faucetFor(exchange)",
+    "txHash": "0x63c31e917705923b576da5550bcbc0c4d16d44c3e7e531a0c2df53cfded151d4",
+    "status": "success"
+  },
+  {
+    "label": "tTSLA.faucetFor(exchange)",
+    "txHash": "0xcabb69e21f48dc56219db3269f63cd7f619d56f72f99b2a5cd4fef33b22e302c",
+    "status": "success"
+  },
+  {
+    "label": "tSPY.faucetFor(exchange)",
+    "txHash": "0x39312825ad38fe9b8b1dcb867fb2bda59b16db161ef45514d9afdf496acc37b4",
+    "status": "success"
+  },
+  {
+    "label": "vault.setPolicy",
+    "txHash": "0xbe67f6e3a26be1dbb3f18ab420916b7bfdde9b79b5c8a2588fb935b6f47dcc9c",
+    "status": "success"
+  }
+]

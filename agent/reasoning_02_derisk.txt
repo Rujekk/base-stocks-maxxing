@@ -1,0 +1,10 @@
+BaseGuard Agent decision — DE-RISK — exit tNVDA after circuit breaker
+Time (unix): 1796218268
+tNVDA: price $164.93 (1h ago $187.42), momentum -12.00%, vol proxy 12.00%, score 0.417
+tAAPL: price $232.15 (1h ago $232.15), momentum +0.00%, vol proxy 2.00%, score 15.000
+tTSLA: price $342.74 (1h ago $342.74), momentum +0.00%, vol proxy 2.00%, score 15.000
+tSPY: price $598.31 (1h ago $598.31), momentum +0.00%, vol proxy 2.00%, score 15.000
+Risk override: tNVDA forced to 0 bps — circuit breaker breached; de-risking is the only permitted direction.
+Targets (bps): {'tNVDA': 0, 'tAAPL': 2972, 'tTSLA': 2972, 'tSPY': 2972}
+Policy respected: each target <= 3800 bps (cap 4000), sum 8916 <= 10000.
+Strategy: momentum + volatility-adjusted risk parity.

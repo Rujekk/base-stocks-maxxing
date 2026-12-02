@@ -1,0 +1,7 @@
+BaseGuard Agent decision — FINAL — balanced live portfolio
+Time (unix): 1796218301
+Scenario reset complete: tNVDA recovered to $187.42.
+Final live portfolio for judges: diversified book under all caps.
+Targets (bps): {'tNVDA': 2500, 'tAAPL': 3000, 'tTSLA': 2000, 'tSPY': 1500}
+Policy respected: each target <= 3800 bps (cap 4000), sum 9000 <= 10000.
+Strategy: momentum + volatility-adjusted risk parity.

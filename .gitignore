@@ -8,3 +8,4 @@ contracts/cache/
 __pycache__/
 agent/.venv/
 *.tsbuildinfo
+video/work/

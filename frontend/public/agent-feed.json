@@ -1,1 +1,49 @@
-{"entries":[{"id":"sample-1","label":"SAMPLE — Rebalance into tNVDA / tSPY","reasoningHash":"0x0000000000000000000000000000000000000000000000000000000000000000","status":"EXECUTED","summary":"[SAMPLE ENTRY — not a real transaction] Agent proposed 25% tNVDA / 25% tSPY / 50% tUSDC cash. All targets were within the on-chain allocation cap and no circuit breaker was breached, so the vault executed the rebalance.","timestamp":"2026-01-01T00:00:00.000Z","txHash":"0x0000000000000000000000000000000000000000000000000000000000000000"},{"id":"sample-2","label":"SAMPLE — Increase blocked by allocation cap","reasoningHash":"0x0000000000000000000000000000000000000000000000000000000000000000","status":"BLOCKED BY GUARDRAIL","summary":"[SAMPLE ENTRY — not a real transaction] Agent proposed raising tTSLA above the vault's maxAllocBps policy cap. The on-chain guardrail rejected the target allocation and no trade was executed.","timestamp":"2026-01-01T00:05:00.000Z","txHash":"0x0000000000000000000000000000000000000000000000000000000000000000"},{"id":"sample-3","label":"SAMPLE — Circuit breaker de-risk","reasoningHash":"0x0000000000000000000000000000000000000000000000000000000000000000","status":"BLOCKED BY GUARDRAIL","summary":"[SAMPLE ENTRY — not a real transaction] After a simulated flash crash, the stop-loss circuit breaker for the affected token was breached. Increasing that position was blocked on-chain; holding or reducing remained allowed.","timestamp":"2026-01-01T00:10:00.000Z","txHash":"0x0000000000000000000000000000000000000000000000000000000000000000"}]}
+{
+  "entries": [
+    {
+      "id": "r3",
+      "label": "Final \u2014 balanced live portfolio",
+      "summary": "Post-recovery rebalance to {'tNVDA': 2500, 'tAAPL': 3000, 'tTSLA': 2000, 'tSPY': 1500}. Vault left live and funded for judges.",
+      "reasoningHash": "0x270d424a0d06f37e6a10bf76aa9a3f69136abeb53ef6076e40351f337961afc7",
+      "status": "EXECUTED",
+      "txHash": "0x71c537ebc4a23e61067c4d85f8baffab57e2898e6994e7f549e4504e22a6801a",
+      "timestamp": "2026-12-02T13:31:41Z"
+    },
+    {
+      "id": "r2",
+      "label": "De-risk \u2014 exit tNVDA",
+      "summary": "Circuit breaker breached; agent exited tNVDA fully and reallocated to {'tNVDA': 0, 'tAAPL': 2972, 'tTSLA': 2972, 'tSPY': 2972}.",
+      "reasoningHash": "0xf7646cdf33e4645fc812b33f0bf11372017586aa9b4518609b42b8e09cec1a86",
+      "status": "EXECUTED",
+      "txHash": "0x46df46d0ebd086fbd51d92912a56f439b3955bf6b51b0c0a275752c2cc46a480",
+      "timestamp": "2026-12-02T13:31:09Z"
+    },
+    {
+      "id": "b2",
+      "label": "Breaker test \u2014 buy-the-dip attempt",
+      "summary": "After a simulated -12% flash crash in tNVDA, the agent tried to increase the position. The circuit breaker (stop-loss -8% / 1h) reverted the transaction (CircuitBreakerActive).",
+      "reasoningHash": "0x4e6aeb1f746639b13c984521bdf7a1f6f5de343d716edfa015b8bd0fad628e32",
+      "status": "BLOCKED BY GUARDRAIL",
+      "txHash": "0xfed02a615498ce18bee91b2a3b93b05f0ed96b363b48ad7146318707d988ecc3",
+      "timestamp": "2026-12-02T13:31:05Z"
+    },
+    {
+      "id": "b1",
+      "label": "Violation test \u2014 allocation cap",
+      "summary": "Proposed tNVDA at 60% vs the 40% on-chain cap. The vault reverted the transaction (AllocationCapExceeded).",
+      "reasoningHash": "0xaa92dad3a85a49560051e65adb6cb296d62c45aa80f1a8ebe282d00d53ac31ca",
+      "status": "BLOCKED BY GUARDRAIL",
+      "txHash": "0x243a1dfc4fe88879c003ec78418fc8276234d7b15460d01142d3dac6bd068e86",
+      "timestamp": "2026-12-02T13:31:01Z"
+    },
+    {
+      "id": "r1",
+      "label": "Rebalance #1 \u2014 initial allocation",
+      "summary": "Strategy targets {'tNVDA': 2250, 'tAAPL': 2250, 'tTSLA': 2250, 'tSPY': 2250}. Executed within all guardrails.",
+      "reasoningHash": "0x18223bda889be49782d0fc0d773e2af1b8b0b8d9e1cba147271349e7462427f2",
+      "status": "EXECUTED",
+      "txHash": "0xbacdd6b3d79d32cfb7157539ae20c6e5343f3a8929db60b3e78347afba88bf65",
+      "timestamp": "2026-12-02T13:30:29Z"
+    }
+  ]
+}

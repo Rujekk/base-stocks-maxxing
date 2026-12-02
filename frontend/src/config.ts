@@ -26,24 +26,24 @@ export const CONFIG = {
   rpcUrl: 'https://sepolia.base.org',
   explorerUrl: 'https://sepolia.basescan.org',
 
-  /** ⚠ PLACEHOLDERS — deploy step must patch every field in this block. */
+  /** Deployed on Base Sepolia — see contracts/deployments.json. */
   addresses: {
     /** MockToken — tUSDC (quote token, 6 decimals) */
-    tUSDC: ZERO_ADDRESS as Address,
+    tUSDC: '0x908fC8E33009fe1F8577373e5a90d0535Cfb2d8F' as Address,
     /** MockToken — tNVDA (18 decimals) */
-    tNVDA: ZERO_ADDRESS as Address,
+    tNVDA: '0xD16cF40ac674862AaeA9C80c6A41A2Fa861339B2' as Address,
     /** MockToken — tAAPL (18 decimals) */
-    tAAPL: ZERO_ADDRESS as Address,
+    tAAPL: '0xea9b441B25ce84423B43f8B642c52491480ba270' as Address,
     /** MockToken — tTSLA (18 decimals) */
-    tTSLA: ZERO_ADDRESS as Address,
+    tTSLA: '0x7608f6d0A348A97d0802b610BD9663A868f14F57' as Address,
     /** MockToken — tSPY (18 decimals) */
-    tSPY: ZERO_ADDRESS as Address,
+    tSPY: '0xF3669abC8F8d9942643B1F37203d3C8E0957fb7C' as Address,
     /** ProgrammableStockOracle */
-    oracle: ZERO_ADDRESS as Address,
+    oracle: '0xd5f6a3C188F357E02A2C684a242a602e2caA5996' as Address,
     /** MockExchange */
-    exchange: ZERO_ADDRESS as Address,
+    exchange: '0xdbb9156388c6D62036fcC589d2522C067A41249b' as Address,
     /** AgenticStockVault */
-    vault: ZERO_ADDRESS as Address,
+    vault: '0x58C106B371566E75544f97f4AE812E19591DB7ef' as Address,
   },
 
   tokens: [
